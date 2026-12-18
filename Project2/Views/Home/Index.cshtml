@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+    Layout = "~/Views/Shared/DamVanHieu_Layout.cshtml";
+}
+<partial name="DamVanHieu_MainContent" />
+@section Scripts {
+    <script>
+        $(function () {
+            $("#btnSearchAjax").on("click", function (e) {
+                e.preventDefault();
+                const keyword = $("#txtSearchKeyword").val();
+
+                $.ajax({
+                    url: '@Url.Action("SearchAjax", "Product")',
+                    type: "GET",
+                    data: { keyword: keyword },
+                    success: function (html) {
+                        $("#ajaxSearchResult").html(html);
+                    },
+                    error: function (xhr) {
+                        console.log("AJAX Error:", xhr.status, xhr.responseText);
+                        $("#ajaxSearchResult").html("<p class='text-danger'>Lỗi tải dữ liệu AJAX (" + xhr.status + ").</p>");
+                    }
+                });
+            });
+        });
+    </script>
+}

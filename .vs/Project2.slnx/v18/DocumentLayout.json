@@ -1,0 +1,315 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.NET\\Project2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\views\\home\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\views\\home\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\views\\shared\\damvanhieu_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\views\\shared\\damvanhieu_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\views\\shared\\damvanhieu_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\views\\shared\\damvanhieu_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\views\\shared\\_productsearchlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\views\\shared\\_productsearchlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\views\\shared\\components\\_4productmin\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\views\\shared\\components\\_4productmin\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\views\\shared\\damvanhieu_maincontent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\views\\shared\\damvanhieu_maincontent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\viewcomponents\\4productminviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\viewcomponents\\4productminviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\views\\shared\\components\\nav\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\views\\shared\\components\\nav\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\viewcomponents\\navviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\viewcomponents\\navviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\.NET\\Project2\\Project2\\Models\\OnlineShopContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Project2\\Models\\OnlineShopContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|d:\\.net\\project2\\project2\\views\\shared\\damvanhieu_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{91AAA652-7EC1-4B4D-B6B7-49488EE8FF4D}|Project2\\Project2.csproj|solutionrelative:project2\\views\\shared\\damvanhieu_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\.NET\\DeThiLTWeb\\20210702\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Views\\Home\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Home\\SignUp.cshtml",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Views\\Home\\SignUp.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Home\\SignUp.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T08:47:36.676Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Project2\\Models\\Customer.cs",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Models\\Customer.cs",
+              "RelativeToolTip": "Project2\\Models\\Customer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T08:46:24.162Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ProductSearchList.cshtml",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\_ProductSearchList.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Shared\\_ProductSearchList.cshtml",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\_ProductSearchList.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Shared\\_ProductSearchList.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T08:35:26.459Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Project2\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Project2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAwDAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T08:33:56.794Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\Components\\_4ProductMin\\Default.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Shared\\Components\\_4ProductMin\\Default.cshtml",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\Components\\_4ProductMin\\Default.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Shared\\Components\\_4ProductMin\\Default.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T08:00:00.901Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "4ProductMinViewComponent.cs",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\ViewComponents\\4ProductMinViewComponent.cs",
+              "RelativeDocumentMoniker": "Project2\\ViewComponents\\4ProductMinViewComponent.cs",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\ViewComponents\\4ProductMinViewComponent.cs",
+              "RelativeToolTip": "Project2\\ViewComponents\\4ProductMinViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T07:30:25.388Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\Components\\Nav\\Default.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Shared\\Components\\Nav\\Default.cshtml",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\Components\\Nav\\Default.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Shared\\Components\\Nav\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T07:22:16.609Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NavViewComponent.cs",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\ViewComponents\\NavViewComponent.cs",
+              "RelativeDocumentMoniker": "Project2\\ViewComponents\\NavViewComponent.cs",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\ViewComponents\\NavViewComponent.cs",
+              "RelativeToolTip": "Project2\\ViewComponents\\NavViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T07:17:12.844Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Program.cs",
+              "RelativeDocumentMoniker": "Project2\\Program.cs",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Program.cs",
+              "RelativeToolTip": "Project2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAACRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T07:15:52.574Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OnlineShopContext.cs",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Models\\OnlineShopContext.cs",
+              "RelativeDocumentMoniker": "Project2\\Models\\OnlineShopContext.cs",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Models\\OnlineShopContext.cs",
+              "RelativeToolTip": "Project2\\Models\\OnlineShopContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T07:14:36.582Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T07:01:51.742Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\.NET\\DeThiLTWeb\\20210702\\index.html",
+              "RelativeDocumentMoniker": "..\\DeThiLTWeb\\20210702\\index.html",
+              "ToolTip": "D:\\.NET\\DeThiLTWeb\\20210702\\index.html",
+              "RelativeToolTip": "..\\DeThiLTWeb\\20210702\\index.html",
+              "ViewState": "AgIAAEUBAAAAAAAAAAAmwHQBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-18T06:57:25.897Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DamVanHieu_MainContent.cshtml",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\DamVanHieu_MainContent.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Shared\\DamVanHieu_MainContent.cshtml",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\DamVanHieu_MainContent.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Shared\\DamVanHieu_MainContent.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T06:55:17.532Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DamVanHieu_Footer.cshtml",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\DamVanHieu_Footer.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Shared\\DamVanHieu_Footer.cshtml",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\DamVanHieu_Footer.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Shared\\DamVanHieu_Footer.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowDkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T06:55:02.844Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DamVanHieu_Layout.cshtml",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\DamVanHieu_Layout.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Shared\\DamVanHieu_Layout.cshtml",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\DamVanHieu_Layout.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Shared\\DamVanHieu_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T06:54:46.324Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DamVanHieu_Header.cshtml",
+              "DocumentMoniker": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\DamVanHieu_Header.cshtml",
+              "RelativeDocumentMoniker": "Project2\\Views\\Shared\\DamVanHieu_Header.cshtml",
+              "ToolTip": "D:\\.NET\\Project2\\Project2\\Views\\Shared\\DamVanHieu_Header.cshtml",
+              "RelativeToolTip": "Project2\\Views\\Shared\\DamVanHieu_Header.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAACkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T06:54:30.185Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

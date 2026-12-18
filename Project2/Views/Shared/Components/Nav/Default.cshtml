@@ -1,0 +1,10 @@
+﻿@model List<Project2.Models.NavItem>
+
+<div class="collapse navbar-collapse" id="bs-megadropdown-tabs">
+	<ul class="nav navbar-nav">
+		@foreach (var item in Model)
+		{
+			<li><a href="#">@item.NavName</a></li>
+		}
+	</ul>
+</div>
